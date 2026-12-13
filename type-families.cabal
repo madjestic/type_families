@@ -1,0 +1,26 @@
+cabal-version:      3.8
+name:               type-families
+version:            0.1.0.0
+synopsis:           a serokell tutorial walkthrough
+-- description:
+license:            BSD-3-Clause
+license-file:       LICENSE
+author:             madiestic
+maintainer:         madjestic13@gmail.com
+-- copyright:
+category:           Language
+build-type:         Simple
+extra-doc-files:    CHANGELOG.md
+-- extra-source-files:
+
+common warnings
+    ghc-options: -Wall -threaded
+
+executable type-families
+    import:           warnings
+    main-is:          Main.hs
+    -- other-modules:
+    -- other-extensions:
+    build-depends:    base ^>=4.19.2.0
+    hs-source-dirs:   app
+    default-language: GHC2021
